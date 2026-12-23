@@ -32,20 +32,6 @@ sbpipe/
 
 ## 3. Biên dịch driver
 
-Mở Terminal Ubuntu tại thư mục chứa `sbpipe.c` và `run.sh`. Trên máy ảo đã dùng để thực hành, chạy:
-
-```bash
-cd ~/Lab_cuoiki/sbpipe
-uname -r
-nproc
-```
-
-Nếu chưa có công cụ biên dịch và kernel headers, cài bằng lệnh:
-
-```bash
-sudo apt update
-sudo apt install -y build-essential linux-headers-$(uname -r) kmod util-linux python3
-```
 
 Biên dịch driver và xem thông tin module:
 
