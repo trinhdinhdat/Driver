@@ -104,7 +104,7 @@ sudo ./tests/check hold
 sudo ./tests/check stress
 ```
 
-Nhóm Stress sử dụng 4 luồng ghi và 4 luồng đọc trong 61 giây. Các lệnh trên in kết quả ra Terminal. Để lưu đủ bốn file log, thực hiện mục 7 rồi chạy mục 8.
+Nhóm Stress sử dụng 4 luồng ghi và 4 luồng đọc. Các lệnh trên sẽ in kết quả ra Terminal. Để lưu đủ bốn file log, thực hiện mục 7 rồi chạy mục 8.
 
 ## 7. Gỡ driver
 
