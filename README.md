@@ -27,7 +27,6 @@ sbpipe/
 │   └── Makefile      # Biên dịch chương trình kiểm thử
 ├── run.sh            # Chạy đủ 12 ca kiểm thử
 ├── logs/             # Tự tạo khi chạy run.sh
-├── README.md
 └── .gitignore
 ```
 
