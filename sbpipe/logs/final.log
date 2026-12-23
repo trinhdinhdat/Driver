@@ -1,0 +1,37 @@
+Kernel: 7.0.0-44-generic   CPUs: 8
+========== NEGATIVE CONTROL ==========
+T11 PASS  T3 detected BROKEN_WAIT
+
+========== TEST 1: FUNCTIONAL ==========
+T1 PASS isolation FIFO ESPIPE EOF
+T2 PASS partial 4096
+T3 wake 0.000 s
+T3 PASS
+T4 wake 0.000 s
+T4 PASS
+T5 PASS EAGAIN atomic partial poll
+T6 PASS EINTR read/write
+T7 PASS EFAULT preserved
+T8 PASS wrap
+TEST 1: FUNCTIONAL: PASS
+
+========== TEST 2: HOLD ==========
+T9 PASS  Module busy while descriptor is open
+TEST 2: HOLD: PASS
+
+========== TEST 3: STRESS ==========
+4 writers, 4 readers, 64-byte records, 61 seconds
+thread 0 sent=25409974 read=25565406
+thread 1 sent=25337864 read=25322254
+thread 2 sent=25334637 read=25625101
+thread 3 sent=25757374 read=25327088
+T10 PASS 61.04s records=101839849 bytes=6517750336
+TEST 3: STRESS: PASS
+
+========== FINAL RESULT (C) ==========
+ALL TESTS PASSED
+
+========== MODULE AND KERNEL ==========
+T9 PASS  Clean unload and capacity=128
+T12 PASS  Kernel log
+FINAL RESULT: ALL TESTS PASSED

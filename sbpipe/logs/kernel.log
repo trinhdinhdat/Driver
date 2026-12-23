@@ -1,0 +1,6 @@
+[22971.025551] sbpipe: loaded 2 devices at 239:0 (capacity=4096, trace=0)
+[22974.404113] sbpipe: unloaded
+[22976.217877] sbpipe: loaded 2 devices at 239:0 (capacity=4096, trace=0)
+[23039.776660] sbpipe: unloaded
+[23040.110672] sbpipe: loaded 2 devices at 239:0 (capacity=128, trace=0)
+[23040.438505] sbpipe: unloaded

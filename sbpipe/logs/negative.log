@@ -1,0 +1,7 @@
+
+========== TEST 1: FUNCTIONAL ==========
+T1 PASS isolation FIFO ESPIPE EOF
+T2 PASS partial 4096
+T3 wake 2.952 s
+T3 FAIL wake timeout (limit 1 s)
+TEST 1: FUNCTIONAL: FAIL
